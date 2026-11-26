@@ -1,0 +1,43 @@
+# 忽略 Godot 导入缓存与构建产物
+
+# ---- Godot ----
+.godot/
+*.translation
+export.cfg
+export_credentials.cfg
+.mono/
+data_*/
+mono_crash.*.json
+
+# 文档用图片不需要被 Godot 导入
+docs/images/*.import
+
+# ---- 网页导出产物（自己构建，见 README）----
+server/pb_public/
+*.pck
+*.wasm
+*.pck.import
+index.js
+
+# ---- PocketBase 运行时与二进制 ----
+server/pb_data/
+server/pb_data_*/
+server/pocketbase
+server/pocketbase.exe
+server/linux/
+server/CHANGELOG.md
+server/LICENSE.md
+
+# ---- 开发期临时文件 ----
+_dl/
+*.bak-*
+*.bak
+*.tmp
+*.log
+*.orig
+*.rej
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
